@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+	<link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+	<title>Frontend Mentor | Article preview component</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="main-site">
+		
+		<!--	card	-->
+		<section class="card">
+			<img class="card__img" src="./assets/images/drawers.jpg" alt="Shift the overall look and feel by adding these wonderful">
+			
+			<!--	  description	 	-->
+			<div class="card__description">
+				<h1 class="card__description__title">Shift the overall look and feel by adding these wonderful touches to furniture in your home</h1>
+				<p class="card__description__info">Ever been in a room and felt like something was missing? Perhaps it felt slightly bare and uninviting. I’ve got some simple tips to help you make any room feel complete.</p>
+				
+				<!--		profile		-->
+				<div class="card__description__profile">
+					<img class="card__description__profile__avatar" src="./assets/images/avatar-michelle.jpg" alt="">
+					<p class="card__description__profile__name">Michelle Appleton</p>
+					<time class="card__description__profile__date">28 Jun 2020</time>
+					<button class="card__description__profile__btn" type="button" id="card__btn__share">
+						<img class="card__description__profile__btn__img" src="./assets/images/icon-share.svg" alt="Share">
+					</button>
+				</div>
+				
+				<!--		share		-->
+				<div class="card__description__share hidden" id="card__description__share" >
+					<p class="card__description__share__text">share</p>
+					<a class="card__description__share__img" href="#"><img src="./assets/images/icon-facebook.svg" alt="share on facebook"></a>
+					<a class="card__description__share__img" href="#"><img src="./assets/images/icon-twitter.svg" alt="share on twitter"></a>
+					<a class="card__description__share__img" href="#"><img src="./assets/images/icon-pinterest.svg" alt="share on pinterest"></a>
+				</div>
+			</div>
+		</section>
+	</main>
+	<script src="./script.js"></script>
+</body>
+</html>
